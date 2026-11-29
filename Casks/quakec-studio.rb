@@ -5,8 +5,8 @@
 # installer package's SHA-256 and writes the result to Casks/quakec-studio.rb in
 # quakecstudio/homebrew-tap, so a change is made in the editor, never in the tap.
 cask "quakec-studio" do
-  version "2026.11.4"
-  sha256 "dfdcf483fa14c5798e60b6f1d9d7eb2e64006b1b87edf5e0f7f445520ba4e03a"
+  version "2026.11.5"
+  sha256 "96966ec221454eddc1b9e4e45854a2fccf08b9323ae47eaf0c394340ca92c9ac"
 
   url "https://github.com/quakecstudio/editor/releases/download/v#{version}/quakec-studio-#{version}-macos-arm64.pkg"
   name "QuakeC Studio"
